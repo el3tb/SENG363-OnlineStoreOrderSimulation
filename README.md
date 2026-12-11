@@ -1,11 +1,10 @@
 
 # Online Store Order Simulation — SENG 363
 
-## Student Information
-- Name: Mohammed Hussain Albaqawi
-- Student ID: 202201961
+## Project Information
 - Course: SENG 363
 - Project Variant: B — Flash Sale
+- Development Type: Individual Project
 
 ## Project Overview
 This project uses Discrete-Event Simulation (DES) in AnyLogic to analyze an online store order processing system. The objective is to determine an appropriate number of servers while maintaining an average waiting time below 30 seconds and avoiding excessive server idle time.
@@ -52,7 +51,7 @@ This project uses Discrete-Event Simulation (DES) in AnyLogic to analyze an onli
 ## Recommendations
 - Four servers are recommended under normal operating conditions.
 - Five servers provide the best performance among the tested flash sale configurations.
-- None of the tested configurations achieved the 30-second waiting time target during the flash sale.
+- None of the tested configurations achieved the 30-second average waiting time target during the flash sale.
 - Additional temporary server capacity should be evaluated during peak demand.
 
 ## Repository Files
@@ -65,11 +64,8 @@ This project uses Discrete-Event Simulation (DES) in AnyLogic to analyze an onli
 The final project report is submitted separately through Blackboard.
 
 ## Project Contributions
-This project was completed individually by Mohammed Hussain Albaqawi, including model development, simulation experiments, data analysis, documentation, and repository management.
+This project was completed individually, including model development, simulation experiments, data analysis, documentation, and repository management.
 
 ## Tools Used
-- AnyLogic
-- GitHub
-
-## Repository
-https://github.com/el3tb/SENG363-OnlineStoreOrderSimulation
+- AnyLogic — Discrete-event simulation and performance analysis.
+- GitHub — Version control and project documentation.
